@@ -1,5 +1,5 @@
 {
-  "checkedAt": "2026-11-26T08:12:35.145Z",
+  "checkedAt": "2026-11-28T07:43:47.490Z",
   "scope": "Verified public profile installations; a lower bound, including maintainers, not active users or total people.",
   "searchQueries": [
     "\"nekomario28.github.io/interactive-project-map\" filename:README.md",
@@ -9,12 +9,12 @@
     {
       "login": "nekomario28",
       "profileRepository": "nekomario28/nekomario28",
-      "commit": "65353fb7c25a2b2f7f8cf20ff3bbc7cd2eb09bfc",
-      "readmeUrl": "https://github.com/nekomario28/nekomario28/blob/65353fb7c25a2b2f7f8cf20ff3bbc7cd2eb09bfc/README.md",
-      "graphUrl": "https://github.com/nekomario28/nekomario28/blob/65353fb7c25a2b2f7f8cf20ff3bbc7cd2eb09bfc/project-map/graph.json",
-      "svgUrl": "https://github.com/nekomario28/nekomario28/blob/65353fb7c25a2b2f7f8cf20ff3bbc7cd2eb09bfc/project-map/galaxy.svg",
-      "embeddedSvgUrl": "https://github.com/nekomario28/nekomario28/blob/65353fb7c25a2b2f7f8cf20ff3bbc7cd2eb09bfc/project-map/galaxy.svg",
-      "graphGeneratedAt": "2026-11-25T22:44:33.939Z"
+      "commit": "c981cde75839dd8a91b518488aef09e9ee9c42a5",
+      "readmeUrl": "https://github.com/nekomario28/nekomario28/blob/c981cde75839dd8a91b518488aef09e9ee9c42a5/README.md",
+      "graphUrl": "https://github.com/nekomario28/nekomario28/blob/c981cde75839dd8a91b518488aef09e9ee9c42a5/project-map/graph.json",
+      "svgUrl": "https://github.com/nekomario28/nekomario28/blob/c981cde75839dd8a91b518488aef09e9ee9c42a5/project-map/galaxy.svg",
+      "embeddedSvgUrl": "https://github.com/nekomario28/nekomario28/blob/c981cde75839dd8a91b518488aef09e9ee9c42a5/project-map/galaxy.svg",
+      "graphGeneratedAt": "2026-11-27T22:19:00.877Z"
     },
     {
       "login": "rotep",
@@ -29,21 +29,21 @@
     {
       "login": "RPG-478",
       "profileRepository": "RPG-478/RPG-478",
-      "commit": "4e432e24442b0c4b37405216403abb77c857c12f",
-      "readmeUrl": "https://github.com/RPG-478/RPG-478/blob/4e432e24442b0c4b37405216403abb77c857c12f/README.md",
-      "graphUrl": "https://github.com/RPG-478/RPG-478/blob/4e432e24442b0c4b37405216403abb77c857c12f/project-map/graph.json",
-      "svgUrl": "https://github.com/RPG-478/RPG-478/blob/4e432e24442b0c4b37405216403abb77c857c12f/project-map/galaxy.svg",
-      "embeddedSvgUrl": "https://github.com/RPG-478/RPG-478/blob/4e432e24442b0c4b37405216403abb77c857c12f/project-map/galaxy.svg",
+      "commit": "6e3b3076012030b34395612cd14ecb4fba22bcd5",
+      "readmeUrl": "https://github.com/RPG-478/RPG-478/blob/6e3b3076012030b34395612cd14ecb4fba22bcd5/README.md",
+      "graphUrl": "https://github.com/RPG-478/RPG-478/blob/6e3b3076012030b34395612cd14ecb4fba22bcd5/project-map/graph.json",
+      "svgUrl": "https://github.com/RPG-478/RPG-478/blob/6e3b3076012030b34395612cd14ecb4fba22bcd5/project-map/galaxy.svg",
+      "embeddedSvgUrl": "https://github.com/RPG-478/RPG-478/blob/6e3b3076012030b34395612cd14ecb4fba22bcd5/project-map/galaxy.svg",
       "graphGeneratedAt": "2026-11-17T03:38:48.185Z"
     },
     {
       "login": "syun88",
       "profileRepository": "syun88/syun88",
-      "commit": "0b89b8b1f445a5404c705fe2e4d4f83922c8852b",
-      "readmeUrl": "https://github.com/syun88/syun88/blob/0b89b8b1f445a5404c705fe2e4d4f83922c8852b/README.md",
-      "graphUrl": "https://github.com/syun88/syun88/blob/0b89b8b1f445a5404c705fe2e4d4f83922c8852b/project-map/graph.json",
-      "svgUrl": "https://github.com/syun88/syun88/blob/0b89b8b1f445a5404c705fe2e4d4f83922c8852b/project-map/galaxy.svg",
-      "embeddedSvgUrl": "https://github.com/syun88/syun88/blob/0b89b8b1f445a5404c705fe2e4d4f83922c8852b/project-map/galaxy.svg",
+      "commit": "795df72fcfe0d7393983f40025b188a0316c3c06",
+      "readmeUrl": "https://github.com/syun88/syun88/blob/795df72fcfe0d7393983f40025b188a0316c3c06/README.md",
+      "graphUrl": "https://github.com/syun88/syun88/blob/795df72fcfe0d7393983f40025b188a0316c3c06/project-map/graph.json",
+      "svgUrl": "https://github.com/syun88/syun88/blob/795df72fcfe0d7393983f40025b188a0316c3c06/project-map/galaxy.svg",
+      "embeddedSvgUrl": "https://github.com/syun88/syun88/blob/795df72fcfe0d7393983f40025b188a0316c3c06/project-map/galaxy.svg",
       "graphGeneratedAt": "2026-11-26T03:38:13.757Z"
     }
   ],
